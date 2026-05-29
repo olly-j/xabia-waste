@@ -1,474 +1,247 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0b5cff" />
-    
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3784314933458462" crossorigin="anonymous"></script>
-    <meta name="google-adsense-account" content="ca-pub-3784314933458462">
-    
-    <!-- Primary SEO Meta Tags -->
-    <title>Xàbia Waste Schedule - Javea Rubbish Collection Times | Real-time Waste Management</title>
-    <meta name="description" content="Find out what waste you can throw away now in Xàbia/Javea. Real-time rubbish collection schedule, recycling times, and waste management rules. Available in English, Spanish, Valencian, German, French, and Dutch." />
-    <meta name="keywords" content="xàbia waste, javea rubbish, xabia bins, javea trash collection, xàbia recycling, javea waste schedule, xabia rubbish times, javea garbage, xàbia waste management, javea recycling schedule, xabia waste rules, javea rubbish collection, xàbia garbage times, javea waste disposal, xabia rubbish schedule, javea waste collection times, xàbia recycling rules, javea garbage collection, xabia waste management javea, javea rubbish disposal" />
-    <meta name="author" content="Olly Jeffers" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://xabia-waste.com/" />
-    <meta property="og:title" content="Xàbia Waste Schedule - Real-time Rubbish Collection Times" />
-    <meta property="og:description" content="Find out what waste you can throw away now in Xàbia/Javea. Real-time rubbish collection schedule and recycling times." />
-    <meta property="og:image" content="https://xabia-waste.com/icons/app-icon-512.png" />
-    <meta property="og:image:width" content="512" />
-    <meta property="og:image:height" content="512" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:site_name" content="Xàbia Waste" />
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://xabia-waste.com/" />
-    <meta property="twitter:title" content="Xàbia Waste Schedule - Real-time Rubbish Collection Times" />
-    <meta property="twitter:description" content="Find out what waste you can throw away now in Xàbia/Javea. Real-time rubbish collection schedule and recycling times." />
-    <meta property="twitter:image" content="https://xabia-waste.com/icons/app-icon-512.png" />
-    
-    <!-- Multi-language Meta Tags -->
-    <link rel="alternate" hreflang="en" href="https://xabia-waste.com/" />
-    <link rel="alternate" hreflang="es" href="https://xabia-waste.com/?lang=es" />
-    <link rel="alternate" hreflang="ca" href="https://xabia-waste.com/?lang=va" />
-    <link rel="alternate" hreflang="de" href="https://xabia-waste.com/?lang=de" />
-    <link rel="alternate" hreflang="fr" href="https://xabia-waste.com/?lang=fr" />
-    <link rel="alternate" hreflang="nl" href="https://xabia-waste.com/?lang=nl" />
-    <link rel="alternate" hreflang="x-default" href="https://xabia-waste.com/" />
-    
-    <!-- Security Headers -->
-    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-    <meta http-equiv="X-Frame-Options" content="DENY" />
-    <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
-    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
-    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com;" />
-    
-    <!-- PWA Meta Tags -->
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" href="./icons/app-icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./icons/app-icon.svg" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="Xàbia Waste" />
-    
-    <!-- Preload Critical Resources -->
-    <link rel="preload" href="./styles.css" as="style" />
-    <link rel="preload" href="./app.js" as="script" />
-    <link rel="preload" href="./icons/app-icon.svg" as="image" />
-    
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="./styles.css" />
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX', {
-        page_title: 'Xàbia Waste Schedule',
-        page_location: window.location.href,
-        custom_map: {
-          'custom_parameter_1': 'waste_schedule',
-          'custom_parameter_2': 'javea_xabia'
-        }
-      });
-    </script>
-    
-    <!-- Structured Data -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f5d4f">
+    <meta name="color-scheme" content="light dark">
+
+    <title>Xabia Waste Checker - Bin Disposal Times for Xabia/Javea</title>
+    <meta
+      name="description"
+      content="Check whether common household waste can be deposited now in Xabia/Javea, with seasonal time windows, Ecoparc guidance, source links, and multilingual labels."
+    >
+    <meta name="author" content="Olly Jeffers">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://xabia-waste.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://xabia-waste.com/">
+    <meta property="og:title" content="Xabia Waste Checker">
+    <meta
+      property="og:description"
+      content="A lightweight public checker for household waste disposal windows in Xabia/Javea."
+    >
+    <meta property="og:image" content="https://xabia-waste.com/icons/app-icon-512.png">
+    <meta property="og:site_name" content="Xabia Waste">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Xabia Waste Checker">
+    <meta
+      name="twitter:description"
+      content="Check household waste disposal windows in Xabia/Javea."
+    >
+    <meta name="twitter:image" content="https://xabia-waste.com/icons/app-icon-512.png">
+
+    <link rel="alternate" hreflang="en" href="https://xabia-waste.com/">
+    <link rel="alternate" hreflang="es" href="https://xabia-waste.com/?lang=es">
+    <link rel="alternate" hreflang="ca" href="https://xabia-waste.com/?lang=va">
+    <link rel="alternate" hreflang="de" href="https://xabia-waste.com/?lang=de">
+    <link rel="alternate" hreflang="fr" href="https://xabia-waste.com/?lang=fr">
+    <link rel="alternate" hreflang="nl" href="https://xabia-waste.com/?lang=nl">
+    <link rel="alternate" hreflang="x-default" href="https://xabia-waste.com/">
+
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/app-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icons/app-icon-192.png">
+    <link rel="preload" href="./styles.css" as="style">
+    <link rel="modulepreload" href="./app.js">
+    <link rel="modulepreload" href="./src/schedule-rules.js">
+    <link rel="modulepreload" href="./src/translations.js">
+    <link rel="stylesheet" href="./styles.css">
+
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "Xàbia Waste Schedule",
-      "alternateName": "Javea Rubbish Collection Times",
-      "description": "Real-time waste management and rubbish collection schedule for Xàbia/Javea, Spain. Find out what waste you can throw away now with time-based rules and seasonal schedules.",
-      "url": "https://xabia-waste.com/",
-      "applicationCategory": "UtilityApplication",
-      "operatingSystem": "Web Browser",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "EUR"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "ratingCount": "127"
-      },
-      "datePublished": "2024-01-01",
-      "dateModified": "2024-12-19",
-      "author": {
-        "@type": "Person",
-        "name": "Olly Jeffers",
-        "url": "https://github.com/oliverjeffers"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Xàbia Waste",
-        "url": "https://xabia-waste.com/"
-      },
-      "location": {
-        "@type": "Place",
-        "name": "Xàbia/Javea",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Xàbia",
-          "addressRegion": "Alicante",
-          "addressCountry": "ES"
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Xabia Waste Checker",
+        "alternateName": "Xabia/Javea Bin Disposal Times",
+        "url": "https://xabia-waste.com/",
+        "description": "A lightweight browser utility for checking common household waste disposal windows in Xabia/Javea.",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "inLanguage": ["en", "es", "ca", "de", "fr", "nl"],
+        "author": {
+          "@type": "Person",
+          "name": "Olly Jeffers",
+          "url": "https://github.com/oliverjeffers"
         }
-      },
-      "keywords": "xàbia waste, javea rubbish, xabia bins, javea trash collection, xàbia recycling, javea waste schedule, xabia rubbish times, javea garbage, xàbia waste management, javea recycling schedule, xabia waste rules, javea rubbish collection, xàbia garbage times, javea waste disposal, xabia rubbish schedule, javea waste collection times, xàbia recycling rules, javea garbage collection, xabia waste management javea, javea rubbish disposal",
-      "inLanguage": ["en", "es", "ca", "de", "fr", "nl"],
-      "screenshot": "https://xabia-waste.com/icons/app-icon-512.png",
-      "softwareVersion": "1.0.0",
-      "featureList": [
-        "Real-time waste collection schedule",
-        "Multi-language support",
-        "Time-based waste rules",
-        "Seasonal schedules",
-        "Offline functionality",
-        "Progressive Web App"
-      ]
-    }
-    </script>
-    
-    <!-- Local Business Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Xàbia Waste Management",
-      "description": "Municipal waste collection and recycling services in Xàbia/Javea, Spain",
-      "url": "https://xabia-waste.com/",
-      "telephone": "+34-965-790-000",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Plaza Mayor",
-        "addressLocality": "Xàbia",
-        "addressRegion": "Alicante",
-        "postalCode": "03730",
-        "addressCountry": "ES"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "38.7895",
-        "longitude": "0.1667"
-      },
-      "openingHours": "Mo-Su 00:00-23:59",
-      "serviceArea": {
-        "@type": "City",
-        "name": "Xàbia/Javea"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Waste Collection Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Organic Waste Collection",
-              "description": "Bi-weekly organic waste collection"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Recycling Collection",
-              "description": "Weekly recycling collection"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "General Waste Collection",
-              "description": "Daily general waste collection"
-            }
-          }
-        ]
       }
-    }
     </script>
   </head>
   <body>
-    <div class="glass-container">
-      <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
-        <symbol id="i-organic" viewBox="0 0 24 24">
-          <path fill="currentColor" d="M12 2c1.5 2.5 1.2 4.6-.9 6.1c-2.1 1.5-3.8 3.6-4.7 6.1c-1 2.8.4 5.7 3.2 6.6c2.8.9 5.7-.6 6.6-3.4c.3-.9.5-1.9.5-2.8c0-2.4-.9-4.6-2.6-6.3C12.6 6 12.1 4.1 12 2Z"/>
-        </symbol>
-        <symbol id="i-other" viewBox="0 0 24 24">
-          <path fill="currentColor" d="M7 4h10l1 2h3v2H3V6h3l1-2Zm-2 6h14l-1.2 9.1c-.1.9-.9 1.9-1.8 1.9H8c-.9 0-1.7-1-1.8-1.9L5 10Z"/>
-        </symbol>
-        <symbol id="i-glass" viewBox="0 0 24 24">
-          <path fill="currentColor" d="M7 2h10v6c0 2.2-1.8 4-4 4v8h-2v-8c-2.2 0-4-1.8-4-4V2Z"/>
-        </symbol>
-        <symbol id="i-recycle" viewBox="0 0 24 24">
-          <path fill="currentColor" d="M7.7 6.3L10 2l2 1.2l-1.6 2.7l1.7 3H8.3l-.6-1.1l-2 .9L5 7.6l2.7-1.3Zm11.3 6.4l3 5.1l-1.9 1.1l-1.6-2.7l-3.5.1l1.9-3.3l1.1.1l.3-2.2l1.7.1l-.9 1.7ZM4 14.2l1-2l2 .9l-.8 1.5l2.8 2.1l-3.7 2.2l-.6-1l-2.1.4l-.8-1.8L4 14.2Z"/>
-        </symbol>
-        <symbol id="i-bulky" viewBox="0 0 24 24">
-          <path fill="currentColor" d="M3 6h14v10H3V6Zm16 3h2v7h-2V9ZM6 18h8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2Z"/>
-        </symbol>
-        <symbol id="i-install" viewBox="0 0 24 24">
-          <path fill="currentColor" d="M12 2v10.6l3.3-3.3l1.4 1.4L12 16.4L7.3 10.7l1.4-1.4L12 12.6V2h0ZM5 20h14v2H5v-2Z"/>
-        </symbol>
-      </svg>
+    <svg aria-hidden="true" class="svg-sprite">
+      <symbol id="icon-leaf" viewBox="0 0 24 24">
+        <path d="M20.5 3.5C12.8 3.6 6.8 6 4.2 10.6c-1.8 3.2-1 6.9 1.8 8.5 3 1.7 6.5.3 8.1-3.1.9-1.9 1.3-4.1 1.3-6.3 1.8-.9 3.6-2.9 5.1-6.2Z" />
+        <path d="M5 19c2.8-4.4 6.3-7.5 10.7-9.5" />
+      </symbol>
+      <symbol id="icon-bin" viewBox="0 0 24 24">
+        <path d="M7 7h10l-.7 12.1a2 2 0 0 1-2 1.9H9.7a2 2 0 0 1-2-1.9L7 7Z" />
+        <path d="M5 7h14M9 7l.6-3h4.8L15 7" />
+      </symbol>
+      <symbol id="icon-glass" viewBox="0 0 24 24">
+        <path d="M8 3h8v5a4 4 0 0 1-3 3.9V20h3M8 20h8M11 11.9A4 4 0 0 1 8 8V3" />
+      </symbol>
+      <symbol id="icon-recycle" viewBox="0 0 24 24">
+        <path d="m8.4 7 2.1-3.6 2 3.4M10.5 3.4l3.2 1.9M15.8 11.8h4.1l-2 3.6M19.9 11.8l-.1-3.7M8 15.2l-2.1 3.6h4.3M5.9 18.8 4 15.5" />
+      </symbol>
+      <symbol id="icon-sofa" viewBox="0 0 24 24">
+        <path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" />
+        <path d="M4 11h16a2 2 0 0 1 2 2v5H2v-5a2 2 0 0 1 2-2Z" />
+        <path d="M6 18v2M18 18v2" />
+      </symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.2 4.2L19 7" />
+      </symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24">
+        <path d="M12 8v5M12 17h.01" />
+        <path d="M10.3 4.4 2.9 17.1A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.9L13.7 4.4a2 2 0 0 0-3.4 0Z" />
+      </symbol>
+    </svg>
 
-      <header class="app-header">
-        <div class="title-row">
-          <div class="title-with-icon">
-            <img src="./icons/app-icon.svg" alt="Xàbia Waste" class="app-icon" />
-            <h1 id="app-title">Xàbia Waste</h1>
-          </div>
-          <span id="season-badge" class="badge badge-season">–</span>
-        </div>
-        <div class="controls-row">
-          <div class="lang-toggle" role="group" aria-label="Language">
-            <button class="chip" data-lang="en">EN</button>
-            <button class="chip" data-lang="es">ES</button>
-            <button class="chip" data-lang="va">VA</button>
-            <button class="chip" data-lang="de">DE</button>
-            <button class="chip" data-lang="fr">FR</button>
-            <button class="chip" data-lang="nl">NL</button>
-          </div>
-
-        </div>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="#checker" aria-label="Xabia Waste home">
+          <img src="./icons/app-icon.svg" alt="" width="40" height="40">
+          <span>
+            <strong>Xabia Waste</strong>
+            <small data-i18n="brand_subtitle">Bin disposal checker</small>
+          </span>
+        </a>
+        <nav class="language-control" aria-label="Language">
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="es">ES</button>
+          <button type="button" data-lang="va">VA</button>
+          <button type="button" data-lang="de">DE</button>
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="nl">NL</button>
+        </nav>
       </header>
 
-      <main class="container">
-        <!-- Hero Information Section -->
-        <section class="hero-info">
-                      <div class="hero-content">
-              <h2 class="hero-title" data-i18n="hero_title">Smart Waste Management for Xàbia/Javea</h2>
-              <p class="hero-description" data-i18n="hero_description">
-                Never miss your waste disposal times again. This app provides real-time information about when you can put different types of waste in their respective communal bins in Xàbia/Javea, helping you avoid fines and contribute to a cleaner environment.
-              </p>
-              
-              <!-- Quick Navigation -->
-              <div class="quick-nav">
-                <a href="#waste-tool" class="nav-btn primary" data-i18n="check_waste_times">Check Waste Times Now</a>
-                <a href="#waste-info" class="nav-btn secondary" data-i18n="learn_waste_types">Learn About Waste Types</a>
-              </div>
-              
-              <div class="info-cards">
-                <div class="info-card">
-                  <div class="info-icon">🕒</div>
-                  <div>
-                    <h3 data-i18n="real_time_schedule">Real-Time Schedule</h3>
-                    <p data-i18n="real_time_schedule_desc">Check current waste disposal times instantly, with seasonal adjustments for summer and winter schedules.</p>
-                  </div>
-                </div>
-                
-                <div class="info-card">
-                  <div class="info-icon">♻️</div>
-                  <div>
-                    <h3 data-i18n="proper_recycling">Proper Recycling</h3>
-                    <p data-i18n="proper_recycling_desc">Learn about different waste types and their specific disposal times to ensure proper recycling.</p>
-                  </div>
-                </div>
-                
-                <div class="info-card">
-                  <div class="info-icon">💰</div>
-                  <div>
-                    <h3 data-i18n="avoid_fines">Avoid Fines</h3>
-                    <p data-i18n="avoid_fines_desc">Municipal regulations require specific timing for waste disposal. This app helps you comply and avoid penalties.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div class="waste-types-info" id="waste-info">
-              <h3 data-i18n="waste_disposal_types">Waste Disposal Types</h3>
-              <div class="accordion">
-                <div class="accordion-item">
-                  <button class="accordion-header">
-                    <svg class="waste-type-icon" aria-hidden="true"><use href="#i-organic"></use></svg>
-                    <span data-i18n="organic_waste">Organic Waste</span>
-                    <svg class="accordion-arrow" viewBox="0 0 24 24" width="16" height="16">
-                      <path fill="currentColor" d="M7 10l5 5 5-5z"/>
-                    </svg>
-                  </button>
-                  <div class="accordion-content">
-                    <p data-i18n="organic_waste_desc">Food scraps, garden waste, and biodegradable materials. Collected bi-weekly with specific time windows.</p>
-                  </div>
-                </div>
-                
-                <div class="accordion-item">
-                  <button class="accordion-header">
-                    <svg class="waste-type-icon" aria-hidden="true"><use href="#i-other"></use></svg>
-                    <span data-i18n="general_waste">General Waste</span>
-                    <svg class="accordion-arrow" viewBox="0 0 24 24" width="16" height="16">
-                      <path fill="currentColor" d="M7 10l5 5 5-5z"/>
-                    </svg>
-                  </button>
-                  <div class="accordion-content">
-                    <p data-i18n="general_waste_desc">Non-recyclable household waste. Daily collection with evening time restrictions.</p>
-                  </div>
-                </div>
-                
-                <div class="accordion-item">
-                  <button class="accordion-header">
-                    <svg class="waste-type-icon" aria-hidden="true"><use href="#i-glass"></use></svg>
-                    <span data-i18n="glass_containers">Glass Containers</span>
-                    <svg class="accordion-arrow" viewBox="0 0 24 24" width="16" height="16">
-                      <path fill="currentColor" d="M7 10l5 5 5-5z"/>
-                    </svg>
-                  </button>
-                  <div class="accordion-content">
-                    <p data-i18n="glass_containers_desc">Glass bottles and jars. Available 24/7 except during quiet hours (23:00-08:00).</p>
-                  </div>
-                </div>
-                
-                <div class="accordion-item">
-                  <button class="accordion-header">
-                    <svg class="waste-type-icon" aria-hidden="true"><use href="#i-recycle"></use></svg>
-                    <span data-i18n="recyclables">Recyclables</span>
-                    <svg class="accordion-arrow" viewBox="0 0 24 24" width="16" height="16">
-                      <path fill="currentColor" d="M7 10l5 5 5-5z"/>
-                    </svg>
-                  </button>
-                  <div class="accordion-content">
-                    <p data-i18n="recyclables_desc">Paper, cardboard, plastic, and metal containers. Available anytime for your convenience.</p>
-                  </div>
-                </div>
-                
-                <div class="accordion-item">
-                  <button class="accordion-header">
-                    <svg class="waste-type-icon" aria-hidden="true"><use href="#i-bulky"></use></svg>
-                    <span data-i18n="bulky_items">Bulky Items</span>
-                    <svg class="accordion-arrow" viewBox="0 0 24 24" width="16" height="16">
-                      <path fill="currentColor" d="M7 10l5 5 5-5z"/>
-                    </svg>
-                  </button>
-                  <div class="accordion-content">
-                    <p data-i18n="bulky_items_desc">Large items, furniture, and electronics. Must be taken to Ecoparc during operating hours.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div class="location-info">
-              <h3 data-i18n="about_xabia">About Xàbia/Javea</h3>
-              <div class="location-content">
-                <p data-i18n="about_xabia_desc">
-                  Xàbia (Valencian) or Javea (Spanish) is a coastal municipality in the Marina Alta region of Alicante, Spain. 
-                  <button class="show-more-btn" onclick="toggleLocationInfo()">
-                    <span class="show-more-text" data-i18n="show_more">Show more</span>
-                    <svg class="show-more-arrow" viewBox="0 0 24 24" width="16" height="16">
-                      <path fill="currentColor" d="M7 10l5 5 5-5z"/>
-                    </svg>
-                  </button>
-                  <span class="location-text-continued" style="display: none;">
-                    With a population of over 27,000 residents and a significant international community, the town has implemented 
-                    strict waste management regulations to maintain its beautiful Mediterranean environment and comply with EU recycling targets.
-                  </span>
-                </p>
-                <div class="location-expanded" style="display: none;">
-                  <p data-i18n="about_xabia_expanded">
-                    The municipality operates an advanced waste collection system with specific timing requirements to minimize 
-                    environmental impact and ensure efficient collection services for residents and visitors alike.
-                  </p>
-                </div>
-              </div>
-            </div>
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="utility-line" id="season-label">--</p>
+            <h1 id="hero-title" data-i18n="hero_title">Check Xabia/Javea bin times before you go.</h1>
+            <p data-i18n="hero_body">
+              A fast, multilingual checker for common household waste disposal windows, with source links and a clear reminder to verify local notices for changes.
+            </p>
+          </div>
+          <div class="source-summary" role="note">
+            <svg aria-hidden="true"><use href="#icon-alert"></use></svg>
+            <p data-i18n="source_summary">
+              Schedule rules are source-linked but should be verified against current municipal notices before relying on them.
+            </p>
           </div>
         </section>
 
-        <div class="content-container">
-          <section class="time-control" id="waste-tool">
-            <div class="time-display">
-              <span id="current-time" class="time-large">00:00</span>
-              <span id="current-date" class="date-small">Today</span>
+        <section class="checker-grid" id="checker" aria-labelledby="checker-title">
+          <div class="panel control-panel">
+            <div class="panel-heading">
+              <h2 id="checker-title" data-i18n="checker_title">Waste status</h2>
+              <p data-i18n="checker_intro">Move the time to preview today, yesterday, or tomorrow.</p>
             </div>
-            <div class="slider-container">
-              <input id="time-slider" type="range" min="-96" max="96" value="0" step="1" 
-                     aria-label="Adjust time to check waste collection status" 
-                     aria-describedby="slider-labels" />
-              <div class="slider-labels" id="slider-labels" role="group" aria-label="Time range">
-                <span>-24h</span>
-                <span>Now</span>
-                <span>+24h</span>
-              </div>
-            </div>
-          </section>
 
-          <!-- Top Ad Placement - High visibility, non-intrusive -->
-          <div class="ad-container ad-top">
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-3784314933458462"
-                 data-ad-slot="YOUR_AD_SLOT_1"
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>
-               (adsbygoogle = window.adsbygoogle || []).push({});
-            </script>
+            <div class="time-card" aria-live="polite">
+              <span id="current-time" class="time-value">00:00</span>
+              <span id="current-date" class="date-value">Today</span>
+            </div>
+
+            <div class="slider-label">
+              <label for="time-slider" data-i18n="slider_label">Time preview</label>
+              <output id="slider-output" for="time-slider">Now</output>
+            </div>
+            <input id="time-slider" type="range" min="-96" max="96" value="0" step="1">
+            <div class="slider-scale" aria-hidden="true">
+              <span>-24h</span>
+              <span data-i18n="now">Now</span>
+              <span>+24h</span>
+            </div>
           </div>
 
-          <section class="waste-status">
-            <ul class="waste-list" id="waste-list"></ul>
+          <section class="panel status-panel" aria-label="Waste disposal status">
+            <ul class="status-list" id="waste-list"></ul>
           </section>
+        </section>
 
-          <!-- Middle Ad Placement - After waste status, high engagement -->
-          <div class="ad-container ad-middle">
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-3784314933458462"
-                 data-ad-slot="YOUR_AD_SLOT_2"
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>
-               (adsbygoogle = window.adsbygoogle || []).push({});
-            </script>
-          </div>
-
-          <!-- Amazon Associates Product Recommendations -->
-          <section class="product-recommendations">
-            <h3>Eco-Friendly Waste Solutions</h3>
-            <div class="product-grid" id="product-grid">
-              <!-- Products will be dynamically loaded here -->
+        <section class="info-layout" aria-label="Waste guidance and sources">
+          <div class="panel">
+            <h2 data-i18n="rules_title">How to use this checker</h2>
+            <div class="rule-list">
+              <article>
+                <svg aria-hidden="true"><use href="#icon-clock"></use></svg>
+                <div>
+                  <h3 data-i18n="rule_time_title">Respect posted times</h3>
+                  <p data-i18n="rule_time_body">Use this as a quick check, then follow municipal signage, local notices, and any building-specific instructions.</p>
+                </div>
+              </article>
+              <article>
+                <svg aria-hidden="true"><use href="#icon-recycle"></use></svg>
+                <div>
+                  <h3 data-i18n="rule_sort_title">Sort before disposal</h3>
+                  <p data-i18n="rule_sort_body">Separate glass, packaging, paper/cardboard, organic waste, and remaining household waste into the appropriate containers.</p>
+                </div>
+              </article>
+              <article>
+                <svg aria-hidden="true"><use href="#icon-sofa"></use></svg>
+                <div>
+                  <h3 data-i18n="rule_bulky_title">Use Ecoparc for bulky items</h3>
+                  <p data-i18n="rule_bulky_body">Furniture, appliances, and other bulky items need official Ecoparc or collection guidance rather than street containers.</p>
+                </div>
+              </article>
             </div>
-          </section>
-          <!-- Bottom Ad Placement - Before footer, good for mobile -->
-          <div class="ad-container ad-bottom">
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-3784314933458462"
-                 data-ad-slot="YOUR_AD_SLOT_3"
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>
-               (adsbygoogle = window.adsbygoogle || []).push({});
-            </script>
           </div>
 
-          <footer class="app-footer">
-            <p id="legal" class="legal" data-i18n="legal">Respect municipal rules. Fines apply for violations.</p>
-            <p class="source">
-              <span data-i18n="sources">Sources</span>: 
-              <a href="https://www.ajxabia.com/ver/1282/ecoparc.html" target="_blank" rel="noopener">ajxabia.com</a> · 
-              <a href="https://www.javea.com/en/xabia-actualiza-los-horarios-para-tirar-la-basura-y-advierte-habra-sanciones/" target="_blank" rel="noopener">javea.com</a>
+          <div class="panel source-panel">
+            <h2 data-i18n="sources_title">Sources and verification</h2>
+            <p data-i18n="sources_body">
+              This independent checker is not an official municipal service. Source links are provided so residents and visitors can verify the latest rules.
             </p>
-            <p class="designer-credit">
-              Designed by <a href="https://github.com/oliverjeffers" target="_blank" rel="noopener">Olly Jeffers</a>
-            </p>
-          </footer>
-        </div>
+            <ul>
+              <li>
+                <a href="https://www.ajxabia.com/ver/1284/recogida-de-residuos.html" target="_blank" rel="noopener noreferrer">
+                  Ajuntament de Xabia waste collection
+                </a>
+              </li>
+              <li>
+                <a href="https://www.ajxabia.com/ver/1282/ecoparc.html" target="_blank" rel="noopener noreferrer">
+                  Ajuntament de Xabia Ecoparc
+                </a>
+              </li>
+              <li>
+                <a href="https://www.javea.com/en/xabia-actualiza-los-horarios-para-tirar-la-basura-y-advierte-habra-sanciones/" target="_blank" rel="noopener noreferrer">
+                  Published schedule report used for time-window rules
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="details-section" aria-labelledby="details-title">
+          <h2 id="details-title" data-i18n="details_title">Waste categories</h2>
+          <div class="details-grid" id="details-grid"></div>
+        </section>
       </main>
+
+      <footer class="site-footer">
+        <p data-i18n="footer_note">
+          Independent public utility. Verify current municipal notices before relying on disposal times.
+        </p>
+        <p>
+          <a href="https://github.com/oliverjeffers" target="_blank" rel="noopener noreferrer">Olly Jeffers</a>
+        </p>
+      </footer>
     </div>
 
-    <script src="./app.js"></script>
+    <script type="module" src="./app.js"></script>
   </body>
 </html>
-
-

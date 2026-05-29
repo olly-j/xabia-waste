@@ -1,0 +1,15 @@
+{
+  "name": "xabia-waste",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.js",
+    "check:placeholders": "node tests/placeholders.test.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "axe-core": "^4.10.3"
+  }
+}
